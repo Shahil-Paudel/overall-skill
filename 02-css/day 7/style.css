@@ -1,0 +1,47 @@
+h3{
+    color: aqua;
+    font-size: 60px;
+}
+
+*{
+    background-color: black;
+}
+p{
+    color: chartreuse;
+}
+pre{
+    color: darkblue;
+    font-size: 20px;
+}
+/* 
+Group selector//
+h6,h1,h2{
+color="blue";
+}
+*/
+/*                    
+color="#ffcc88"HEXA
+RGBA=A for density;
+HSL=hue,saturation,lightness;
+*/
+.color{
+    color: burlywood;
+    color:rgb(255,0,0);
+    color:hsl(190,50%,50%);
+    color:hsla(170,50%,50%,0.7);
+
+    
+}
+/* letter and word*/
+/*text
+text allign
+text decoration   text transform upper and lower */
+p{
+    letter-spacing: 5px;/*letter bich spacing*/
+    word-spacing: 10px;
+    word-break: break-all;
+    text-align: center;
+    /* justify*/
+
+
+}

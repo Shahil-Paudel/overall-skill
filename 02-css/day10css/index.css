@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box1{
+    background-color: green;
+    height: 100px;
+}
+.box1::after{
+    content: "desktop";
+}
+.box2{
+    background-color: purple;
+    height: 100px;
+}
+@media(max-width:500px){
+    .box1::after{
+        content:"mobile"
+    }
+}
+/*min width and max width*/
+/*@media(500px<=width<=1000px) new approach for range*/
+@media(500px<=width<=1000px){
+    .box1{
+        background-color:burlywood
+    }
+    .box1::after{
+        content:"tablet view";
+    }
+}

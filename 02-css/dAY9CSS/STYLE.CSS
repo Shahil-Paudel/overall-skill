@@ -1,0 +1,103 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+/*position*/
+.relative{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    /*right,left,top,bottom*/
+    top: 100px;
+    left: 100px;
+}
+.absolute{/* absolute to its parent*/
+    position: relative;
+    width: 50px;
+    height: 50px;
+    background-color: green;
+    /*right,left,top,bottom*/
+    top:100px;
+    right: 100px;
+
+}/*static is default */
+
+.fixed{
+    position: relative;
+    width: 50px;
+    height: 50px; 
+    top: 100px;
+    right: 10px;/*revise*/
+}
+.sticky{/*mixture of fixed and static*/
+    position: relative;
+    top: 0px;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;  
+}
+/*inline ko height cannot be set*/
+/*block ekement and inline element*/
+h1{
+    /*visibility: hidden;*/
+/* display:inline block*/
+    background-color:rosybrown;
+    display: inline;
+    /*visibility: hidden; means content matra harauni*/
+}
+a{
+    background-color: blueviolet;
+    height: 100px;
+    display: block;
+}
+.relat{
+    position: relative;
+    border: 1px solid red;
+}
+.imgs{
+    position: absolute;
+   width:100px ;
+   height:100px ;
+   opacity: 0.5;/*like density*/
+   z-index:-1 ;
+}
+.flex-parent{/*this is parent and flex can only be used in parent*/
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    flex-direction: column-reverse;
+    flex-direction: row;
+    align-items:center ;
+    align-items: start;
+    align-items: end;
+    /*y axis*/
+    justify-content: center;
+    justify-content:start ;
+    justify-content: end;
+     justify-content:space-around ;
+     /*middle ma dheri space side ma ali kaam*/
+     justify-content: space-between;
+    /* justify-content: ;*/
+}
+.child{
+    height:550px ;
+    width:600px ;
+    border: 1px solid black;
+    margin: 10px;
+
+}
+.child1{
+    background-color:red ;
+
+}
+.child2{
+  background-color: green;
+}
+.child3{
+  background-color: yellow;
+}
+.child4{
+    background-color: blue;
+}

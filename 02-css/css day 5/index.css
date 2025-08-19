@@ -1,0 +1,61 @@
+*{
+    margin:0px ;
+    padding:0px ;
+}
+/*pseudo class
+:link
+:visited
+:hover
+:active*/
+a:link{
+    color: aquamarine;
+}
+a:visited{
+
+}
+a:active{
+
+}
+/*pseudo element
+::before:after*/
+a::after{
+    content: "";
+}
+a::before{
+    content:"";
+}
+/*.box1{
+    width: 20em;
+    background-color: var(--red);
+    height: 100px;
+}
+*/
+/* Measurement unit  */
+/* 
+px, em, rem, vh, vw, %
+relative -> %, vh, vw
+absolute -> px, em , rem
+16px  = 1em, 1rem
+*/
+/* px -> pixel -> 1px  = 1px 
+(mobile view <= 568px, 
+tablet view <= 768px, 
+desktop view <= 1200px, 
+large screen) 
+*/
+/* vh , % , vw */
+:root{
+    --red: red;
+}
+p{
+    border: 2px solid red;
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    height: 150px;
+   
+    overflow: scroll;
+    
+    scrollbar-width: thin;
+    scrollbar-color: red blue;
+}

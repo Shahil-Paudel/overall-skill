@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+
+@font-face{
+    font-family: "Shahil";
+    src:url(./assets/ManufacturingConsent-Regular.ttf) ;
+}
+.with-import{
+    font-family:"Bitcount Grid Double";
+    font-size:18px;
+}
+.without-importdownload{
+     font-family:"Shahil";
+     font-size:50px;
+    
+
+}
+
+
+
+.boxmodel{
+    background-color: bisque;
+    text-align: center;
+    border-width: 20px;
+    border-style: solid;
+    border-color: blueviolet;
+    border-radius: 20px;
+    border:5px dotted purple;/* remember*/
+    border-bottom-left-radius: 50px;/*boarder top and bottom*/
+    /*padding*/
+    padding:20px;
+    padding:10px 20px;
+    padding:10px 20px 30px 40px;
+    padding-top:22px;
+    padding-bottom:  32px;
+    padding-right:32px;
+    padding-left:2px;
+    /*Margin*/
+    margin:200px;
+    margin:10px 20px;
+    margin:10px 20px 30px 40px;
+    margin-top:200px;
+    margin-right:100px;
+    margin-bottom:300px;
+    margin-left:500px;
+
+
+}
+
+.center{
+    margin:0 auto;
+    width:50vw;
+    color: blue;
+
+
+}
+.color{
+    width:100px;
+    height:100px;
+    background:linear-gradient( to right,red,green)
+    /*radial-gradient*/
+    
+}
+.shadow{
+    background-color: brown;
+    width: 100px;
+    height: 100px;
+    box-shadow: 10px 10px 20px yellow;
+    text-shadow:10px 10px 2px green;
+
+}
+.textall{
+     margin:0 auto;
+    width:50vw;
+    color:pink;
+
+
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Message Register Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+  <script src="validate.js"></script>
+  <div class="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
+    <h2 class="text-2xl font-bold mb-6 text-center">Register</h2>
+    
+    <form id="registerForm" novalidate>
+      <!-- Name -->
+      <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2" for="name">Full Name</label>
+        <input type="text" id="name" name="name" 
+               class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400" 
+               placeholder="John Doe">
+        <p class="text-red-500 text-sm mt-1 hidden" id="nameError"></p>
+      </div>
+
+      <!-- Email -->
+      <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2" for="email">Email</label>
+        <input type="email" id="email" name="email" 
+               class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400" 
+               placeholder="example@email.com">
+        <p class="text-red-500 text-sm mt-1 hidden" id="emailError"></p>
+      </div>
+
+      <!-- Password -->
+      <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2" for="password">Password</label>
+        <input type="password" id="password" name="password" 
+               class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400" 
+               placeholder="">
+        <p class="text-red-500 text-sm mt-1 hidden" id="passwordError"></p>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2" for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" 
+               class="w-full p-3 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400" 
+               placeholder=""><!--name ko kaam pachi database ma pathauna ko lagi and for and id attribute should be same-->
+        <p class="text-red-500 text-sm mt-1 hidden" id="confirmPasswordError"></p>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" 
+              class="w-full bg-blue-500 text-white p-3 rounded-lg hover:bg-blue-600 transition">
+        Register
+      </button>
+    </form>
+  </div>
+
+  <script src="validate.js"></script>
+
+</body>
+</html>

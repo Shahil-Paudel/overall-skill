@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="alert('hello world')">Click me</button>
+    <button onclick='alert("hello world")'>Click me again</button>
+    <button onclick="this.innerHTML=Date()">Date?</button>
+    <button id="btn">Click me to get date</button>
+    <button onclick="btnClick()">Click me to get your name</button>
+    <button class="sub">subscribe</button>
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('btn').addEventListener('click',()=>{//click garda yo function run huna paryo...yo function ko naam hunna
+            alert(Date())
+        })//subbutton.innertext="subscribed" again subbutton.style.color="red"
+        btnClick=()=>{
+            name= prompt("Enter your name");
+            alert(`hello ${name}`);
+        }
+        const gi=document.getElementsByClassName('sub').addEventListener('mouseover',()=>{
+             gi.style.backgroundcolor='yellow'
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>hello world</h1>
+    <button onclick="alert('hello world')">click</button>
+    <button onclick="btns()">Click me</button>
+    <script src="./script.js">/*this wont execute because it has less power*/
+          document.getElementById('btn').addEventListener('click',() =>{/**/
+            alert('Hello world from internal Js')
+          })
+          function btns(){
+            alert('Hello world from internal Js 2')
+          }
+    </script>
+</body>
+</html>

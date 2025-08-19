@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="name">from id</h1>
+    <h1 claa="name">from class</h1>
+    <h1>from tag</h1>
+    <h1>from query</h1>
+    <h1>from query all</h1>
+    <script>
+        a= document.getElementByID("name");
+        a.innerHTML = "<h1>Hello world</h1>"
+        a.removeAttribute("id");
+
+        b= document.querySelector("img");
+        b.setAttribute('src','http://...')
+
+        c=document.getElementByClassName("name")[0];
+        c.textcontent ="hi"
+        c.style.backgroundColor="red"
+        c.style.fontsize="100px"
+
+        d=document.createElement("div")
+        d.innerText="hello"
+        d.style.backgroundColor="green"
+        d.style.fontsize="100px"
+        document.body.appendChild(d)
+
+        e=document.getElementsByTagName("h2")[0];
+        f=e.innerText;
+        console.log(f);
+
+        g=document.querySelector("h1");
+        h=g.innerText;
+        console.log(h);
+
+        i=document.querySelectorAll("h1");
+        j=i[0].innerText;
+        console.log(j);
+    </script>
+</body>
+</html>
